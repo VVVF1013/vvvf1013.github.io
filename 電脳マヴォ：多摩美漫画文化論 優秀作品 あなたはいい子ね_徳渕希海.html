@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)https://mavo.takekuma.jp/viewer.php?id=1586 -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="”keywords”" content="">
+<title>電脳マヴォ：多摩美漫画文化論 優秀作品   あなたはいい子ね/徳渕希海</title>
+<script async="" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/analytics.js.ダウンロード"></script><script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-64101795-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<link rel="stylesheet" href="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/bootstrap.min.css">
+<link href="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/responsive.css" media="screen" rel="stylesheet" type="text/css">
+    <!-- Le HTML5 shim, for IE6-8 support of HTML5 elements -->
+    <!--[if lt IE 9]>
+    <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <script type="text/javascript" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/jquery-1.11.2.min.js.ダウンロード"></script>
+    <script type="text/javascript" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/bootstrap.min.js.ダウンロード"></script>
+    <script type="text/javascript" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/jquery.lazyload.mini.js.ダウンロード"></script>
+    <script type="text/javascript">
+//<![CDATA[
+
+var adult = 0;
+var width;
+var initialwidth;
+
+function gotop(){
+	$("html, body").animate({ scrollTop: 0 }, 600);
+    return false;
+}
+function zoomOut(){
+	if(width>300)
+		width = width*0.9;
+	
+	$(	"#manga").css("width",width+"px").css("margin","auto");
+}
+function zoomIn(){
+	if(width<initialwidth)
+		width = width*1.1;
+
+	$(	"#manga").css("width",width+"px").css("margin","auto");
+}
+function set(mode){
+	$.post("/modechange.php", {"mode": mode},function(){location.reload()});
+}
+function ok18(){
+		$('#confirm').hide();
+		$('#base').show();	
+}
+$(function(){
+	//タイトルへ戻る
+	var winWidth = $('body').outerWidth(true);
+    var footer = $('#slidefooter');
+    var slide = $('#slide');
+	
+    var showFlug = false;
+	 //panelOpen();	リロード時に不要8/17
+
+    
+	slide.hide();
+	
+    $(window).scroll(function () {
+        panelOpen();
+    });
+	$(window).resize(function(){
+        //winWidth = $('body').outerWidth(true);
+		//$('#slide').css('margin-left', winWidth+'px');
+    });
+	function panelOpen() {
+        if ($(this).scrollTop() >= document.body.scrollHeight - window.innerHeight -600) {
+            if (showFlug == false) {
+                showFlug = true;
+                slide.fadeIn();
+            }
+        } else {
+            if (showFlug) {
+                showFlug = false;
+                slide.fadeOut();
+            }
+        }
+    }
+	//タイトルへ戻る
+
+	width=$("#manga").width();
+	initialwidth=width;
+	
+	if(adult){	//18禁コンテンツ
+		$('#base').hide();
+	}else{
+		$('#confirm').hide();
+	}
+
+	$('#container').bind('contextmenu',function(e){
+		return false;
+	});
+	
+	$("img.lazy").lazyload({
+        effect : "fadeIn",
+		effectspeed: 500
+    });
+});
+
+//]]>
+</script>
+
+<style type="text/css">
+
+body{
+	background-color: rgba(236,232,201,1.00);
+}
+
+#manga{
+	margin-top:10px;	
+	margin-left:auto;
+	margin-right:auto;
+	width:100%;
+	position:relative;
+}
+#manga img{
+	width:100%;
+	height:auto;	
+	display:block;
+	margin-bottom:30px;}
+
+#footer{
+	margin-top:60px;
+	padding-top:60px;
+}
+#toolbar{
+	margin-right: 20px;
+	margin-bottom: 10px;
+	position: fixed;
+	right: 10px;
+	display: block;
+	opacity:0.6;
+	bottom: 35px;
+	z-index:10;
+}
+#manga{
+	margin-bottom:20px;	
+}
+#iconimg{
+	width:200px;	
+}
+#header{
+	height:50px;
+	margin:0;
+	background-color: #db4923;
+	border-color: #e7e7e7;
+	line-height:50px;
+	padding-left:20px;
+}
+#mode{
+	position:absolute;
+	right:5px;
+	top:0px
+}
+#menu img{
+	height:40px;	
+	margin-right:20px;
+}
+#menu{
+	color:#fff;	
+}
+h1{
+	font-size:18px;	
+}
+.container{
+	margin-top:60px;	
+}
+#menu a{
+	color:white;	
+}
+div.ad{
+	margin-bottom: 30px;	
+	margin-top: 30px;	
+}
+.page{
+	position:relative;
+	overflow:hidden;
+	margin-bottom:30px;}
+.protector{	
+	z-index:1;
+	position:absolute;
+	top:0;
+	left:0 ;	
+	height:9999px;
+}
+#banner{
+	margin-bottom:30px;	
+}
+/* 関連マンガ、ランキング*/
+.nav-wrap {
+	position: relative;
+}
+.scroll-nav {
+	width: 100%;
+	background: chocolate; /* メニューの背景色 */
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch; /* 慣性スクロール */
+}
+.scroll-nav ul {
+	/*height: 40px;*/
+	line-height: 40px;
+	margin: 0 auto;
+	list-style: none;
+	padding:0;
+}
+.scroll-nav ul li {
+	float: left;
+	width: 260px; /* メニューの個別の幅 */
+	text-align: center;
+	margin:5px;
+	background-color:orange;
+	position:relative;	/*ランキング表示のため*/
+	border:1px solid white;
+	border-radius:5px;
+}
+.scroll-nav ul li:hover {
+	background: darkorange; /* マウスホバー時の背景色 */
+}
+.scroll-nav ul li a {
+	display: inline-block;
+	color: #fff; /* メニューの文字色 */
+	text-decoration: none;
+}
+.next-btn { /* 右側に固定する部分 */
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 25px; /* 固定部分の幅 */
+	height: 40px; /* メニューの高さに合わせる */
+	line-height: 40px;
+	background: #fff;
+	color: #555;
+}
+.scroll-nav img{
+	width:100%;
+	height:auto;	
+}
+
+#confirm{
+	width: 50%;
+	margin: auto;
+	margin-top: 25%;
+}
+
+#header{
+	background-color:#ff9900;	
+}
+h2{
+	font-size:18px;	
+}
+#prev_story{
+	margin-top:10px;	
+}
+
+/*タイトルへ戻る*/
+#slidefooter {
+	overflow: hidden;
+	position: fixed;
+	width: 100%;
+	bottom: 0;
+	margin: 0 0 0 -8px;
+}
+#slide {
+	background: rgba(85,85,85,0.4);
+	color: #fff;
+	width: 100%;
+	text-align: center;
+}
+#slide-in a {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer; 
+}
+
+#slide-in img {
+	margin: 30px 0 30px 0;
+	opacity: 0.9;
+	max-width: 60%;
+}
+#gotitle {
+	margin: 20px 0 20px 0;
+	text-align: center;
+}
+#gotitle img {
+	max-width: 80%;
+	opacity: 0.01;
+}
+
+@media only screen and (min-width: 771px) { /* PCサイズでの指定 */
+.scroll-nav ul {
+	padding: 0;
+}
+.scroll-nav ul li {
+	width: 360px; /* メニューの個別の幅 */
+}
+#next_story{
+	position:absolute;
+	right:0;	
+}
+}
+</style>
+
+<!-- Adsense mobile-page AD -->
+<script async="" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-7974151078248518",
+    enable_page_level_ads: true
+  });
+</script></head>
+
+<body>
+
+ <nav id="header" class="navbar navbar-default navbar-fixed-top">
+  <div id="menu"><a href="https://mavo.takekuma.jp/index.php"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/header_logo1.png" alt="電脳マヴォ"></a> 
+  <span class="hidden-xs"><strong><a href="https://mavo.takekuma.jp/title.php?title=123">多摩美漫画文化論 優秀作品</a></strong> ›   あなたはいい子ね / <a href="javascript:document.search.submit()">徳渕希海</a></span>
+<form action="https://mavo.takekuma.jp/search.php" method="get" name="search"><input name="keywords" type="hidden" value=" 徳渕希海"></form>
+
+  </div>
+  <div id="mode" class="hidden-xs"> 
+  <div class="btn-group" role="group">
+
+  <button type="button" class="btn btn-success" onclick="set('spread')">見開き</button>
+  <button type="button" class="btn btn-info active" onclick="set('scroll')">スクロール</button>
+
+</div>
+  </div>
+</nav>
+
+
+<div class="container" id="base">
+<div class="row">
+
+<div id="manga" class="">
+
+<h1>  あなたはいい子ね / <a href="javascript:document.search.submit()">徳渕希海</a></h1>
+<p></p>
+<div id="banner">
+</div>
+ 
+    
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/001.jpg" class="img-responsive"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/002.jpg" class="img-responsive"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/003.jpg" data-original="manga/tamabi/13/003.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/004.jpg" data-original="manga/tamabi/13/004.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/005.jpg" data-original="manga/tamabi/13/005.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/006.jpg" data-original="manga/tamabi/13/006.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/007.jpg" data-original="manga/tamabi/13/007.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/008.jpg" data-original="manga/tamabi/13/008.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/009.jpg" data-original="manga/tamabi/13/009.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/010.jpg" data-original="manga/tamabi/13/010.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/011.jpg" data-original="manga/tamabi/13/011.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/012.jpg" data-original="manga/tamabi/13/012.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/013.jpg" data-original="manga/tamabi/13/013.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/014.jpg" data-original="manga/tamabi/13/014.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+<div class="page"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/blank.gif" class="protector"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/015.jpg" data-original="manga/tamabi/13/015.jpg" class="lazy img-responsive" =''="" style="display: block;"></div>
+
+  <div class="ad"><script async="" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/f.txt"></script><!-- レスポンシブ --><ins class="adsbygoogle adslot_1" style="display:block" data-ad-client="ca-pub-7974151078248518" data-ad-slot="6751655987" data-ad-format="auto" data-adsbygoogle-status="done" data-ad-status="filled"><iframe id="aswift_1" name="aswift_1" data-load-complete="true" src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/saved_resource.html"></iframe></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>  
+  
+</div>
+</div>
+
+<p id="gotitle"><a href="https://mavo.takekuma.jp/title.php?title=123"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/backtotitle.jpg"></a></p>
+
+</div>
+
+<div id="slidefooter">
+    <div id="slide" style="display: block;">
+    <div id="slide-in">
+        <a href="https://mavo.takekuma.jp/title.php?title=123"><img src="./電脳マヴォ：多摩美漫画文化論 優秀作品 あなたはいい子ね_徳渕希海_files/backtotitle-b.jpg" alt="タイトルへ戻る"></a>
+    </div>
+    </div>
+</div>
+
+<nav class="hidden-xs" id="toolbar">
+<div class="btn-group-vertical navbar-right">
+<button class="btn btn-default btn-lg" onclick="gotop()"><span class="glyphicon glyphicon-triangle-top" aria-hidden="true"></span></button>
+<button class="btn btn-default btn-lg" onclick="zoomIn()"><span class="glyphicon glyphicon-zoom-in" aria-hidden="true"></span></button>
+<button class="btn btn-default btn-lg" onclick="zoomOut()"><span class="glyphicon glyphicon-zoom-out" aria-hidden="true"></span></button>
+</div>
+</nav>
+
+<nav class="visible-xs" id="toolbar">
+<div class="btn-group-vertical navbar-right">
+<button class="btn btn-default btn-lg" onclick="gotop()"><span class="glyphicon glyphicon-triangle-top" aria-hidden="true"></span></button>
+</div>
+</nav>
+
+
+<div class="frame-by-frame"><div class="frame-by-frame__surface"><div class="frame-by-frame__button frame-by-frame__toggle"></div><div class="frame-by-frame__button frame-by-frame__drag-and-drop"></div><div class="frame-by-frame__button frame-by-frame__resize"></div><div class="frame-by-frame__container"><div>time</div><div class="frame-by-frame__value"></div></div><div class="frame-by-frame__container"><div>duration</div><div class="frame-by-frame__value"></div></div><div class="frame-by-frame__container"><div>frame</div><div class="frame-by-frame__value"></div></div><div class="frame-by-frame__container"><div>framerate</div><div class="frame-by-frame__value"></div></div></div></div></body></html>
