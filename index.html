@@ -4,10 +4,12 @@
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic&display=swap">
     <style type="text/css">
 
         /* <![CDATA[ */
-        body.windows {
+        body {
             background:  #000000;
             color: rgb(255, 255, 255);
             margin: 24pt -12pt 24pt -12pt;
@@ -69,25 +71,8 @@
 
     <script type="text/javascript">
 
-        
-
-        const ua = navigator.userAgent;
         let currentIndex = 0;
         let aaList = [];
-
-        window.addEventListener("DOMContentLoaded", () => {
-            const ua = navigator.userAgent;
-
-            if (ua.includes("Windows")) {
-                document.body.classList.add("windows");
-            }
-            else if (ua.includes("Mac")) {
-                document.body.classList.add("mac");
-            }
-            else {
-                document.body.classList.add("other");
-            }
-        });
 
         var screenWidth  = screen.width,
             screenHeight = screen.height;
